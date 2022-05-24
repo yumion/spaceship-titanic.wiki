@@ -28,3 +28,11 @@
 - Transported: _boolean_
     - Whether the passenger was transported to another dimension. This is the target, the column you are trying to predict.
     - label
+
+## label比率
+```
+True: 50.36%
+False: 49.64%
+```
+
+![image](https://user-images.githubusercontent.com/38414956/170009750-ba231a0e-ce9a-4230-9888-be76fa845fd7.png)
