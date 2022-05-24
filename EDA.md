@@ -75,4 +75,81 @@ Name 0.023007017140227768
 ```
 ![image](https://user-images.githubusercontent.com/38414956/170010619-b38efb4f-a768-4d41-b7c9-f8618ad24104.png)
 
-### 
+### RoomService
+```
+最大: 14327
+最小: 0
+平均: 224.7
+中央: 0
+最頻: 0
+```
+![image](https://user-images.githubusercontent.com/38414956/170012313-f0606d71-4d1f-4c7c-8940-3e5efa193074.png)
+
+
+### FoodCourt
+```
+最大: 29813
+最小: 0
+平均: 458.1
+中央: 0
+最頻: 0
+```
+![image](https://user-images.githubusercontent.com/38414956/170012439-8731bd46-4e6a-4d5d-aa21-9599e06f53c1.png)
+
+
+### ShoppingMall
+```
+最大: 23492
+最小: 0
+平均: 173.7
+中央: 0
+最頻: 0
+```
+![image](https://user-images.githubusercontent.com/38414956/170012530-8841dd2c-dc10-4760-87ef-11da1febddfd.png)
+
+### Spa
+```
+最大: 22408
+最小: 0
+平均: 311.1
+中央: 0
+最頻: 0
+```
+![image](https://user-images.githubusercontent.com/38414956/170012638-6b510b1e-8c26-4d62-8202-6b823266bc61.png)
+
+
+### VRDeck
+```
+最大: 24133
+最小: 0
+平均: 304.9
+中央: 0
+最頻: 0
+```
+![image](https://user-images.githubusercontent.com/38414956/170012749-e374fe86-2f4b-47c4-b5aa-ee55c8d87eff.png)
+
+
+### Total Bill
+```
+最大: 35987
+最小: 0
+平均: 1440.9
+中央: 716
+最頻: 0
+```
+![image](https://user-images.githubusercontent.com/38414956/170012889-dc1725ce-f09d-4d2a-8437-9fb912a92ab8.png)
+
+### CabinDeck
+![image](https://user-images.githubusercontent.com/38414956/170013494-c121cad4-a8de-4c9a-adb5-ef227c696002.png)
+
+### CabinSide
+![image](https://user-images.githubusercontent.com/38414956/170013708-4bcb5e37-3775-424b-87f5-8ef56944823d.png)
+
+
+### CabinNum
+```
+最大: 1894
+最小: 0
+最頻: 82
+```
+![image](https://user-images.githubusercontent.com/38414956/170013769-8e44f297-7fba-4aeb-972f-e7d51af9324a.png)
